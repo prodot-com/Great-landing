@@ -1,3 +1,4 @@
+import { AvatarDemo } from "@/components/AvatarCustom";
 import Logo from "@/lib/logo";
 import { Cannabis } from "lucide-react";
 import Image from "next/image";
@@ -7,10 +8,9 @@ export default function Home() {
   const links = ["Home", "About", "Explore", "Pricing", "Contact"];
 
   return (
-    <div className="min-h-screen w-full relative">
-      <main className="relative min-h-screen w-full">
-        <div className="absolute inset-0 bg-black/40 z-0"/>
-        {/* <div className="absolute inset-0 bg-linear-to-b from-white/85 via-white/20 to-transparent z-0"/> */}
+    <div className="min-h-screen w-full relative bg-black z-0">
+      <main className="relative min-h-screen w-full ">
+        <div className="absolute inset-0 bg-black/40 z-0" />
         <Image 
           src="/pic4.jpg"
           alt="background"
@@ -55,6 +55,16 @@ export default function Home() {
             </div>
 
           </div>
+        </div>
+
+        <div className="absolute top-[24%] left-1/2 -translate-x-1/2 -translate-y-1/2 
+          flex items-center gap-2 bg-[#755917]/35 px-4 py-2 rounded-lg backdrop-blur-lg">
+
+            <AvatarDemo />
+            <p className="text-[15px] text-white font-mono">
+              Trusted by 100+ users worldwide
+            </p>
+
         </div>
 
       </main>
